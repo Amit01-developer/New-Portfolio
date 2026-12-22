@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Mohalla Express platform preview</title>
+  <desc id="desc">A hyperlocal kirana delivery thumbnail with storefront, cart, delivery route, and partner stats.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#7c2d12"/>
+      <stop offset="1" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1030" cy="95" r="220" fill="#fbbf24" opacity="0.12"/>
+  <circle cx="145" cy="620" r="260" fill="#34d399" opacity="0.16"/>
+  <g transform="translate(80 70)">
+    <text x="0" y="28" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">Mohalla Express</text>
+    <text x="0" y="62" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Kirana stores • Cart &amp; checkout • Hyperlocal delivery • Live tracking</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="72" y="158" width="256" height="130" rx="18" fill="url(#card)" stroke="#334155"/>
+    <rect x="358" y="158" width="256" height="130" rx="18" fill="url(#card)" stroke="#334155"/>
+    <rect x="644" y="158" width="256" height="130" rx="18" fill="url(#card)" stroke="#334155"/>
+    <rect x="930" y="158" width="198" height="130" rx="18" fill="url(#card)" stroke="#334155"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="102" y="205" fill="#94a3b8" font-size="18">Kirana partners</text>
+    <text x="102" y="252" fill="#f8fafc" font-size="46" font-weight="800">5</text>
+    <text x="388" y="205" fill="#94a3b8" font-size="18">Products listed</text>
+    <text x="388" y="252" fill="#f8fafc" font-size="46" font-weight="800">50+</text>
+    <text x="674" y="205" fill="#94a3b8" font-size="18">Delivery partners</text>
+    <text x="674" y="252" fill="#34d399" font-size="46" font-weight="800">4</text>
+    <text x="960" y="205" fill="#94a3b8" font-size="18">Orders today</text>
+    <text x="960" y="252" fill="#fbbf24" font-size="46" font-weight="800">87</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="72" y="330" width="514" height="260" rx="22" fill="#0f172a" stroke="#334155"/>
+    <rect x="626" y="330" width="502" height="260" rx="22" fill="#0f172a" stroke="#334155"/>
+  </g>
+  <g transform="translate(102 362)">
+    <rect x="20" y="10" width="414" height="190" rx="16" fill="#fef3c7"/>
+    <path d="M60 60 h120 v20 h-120 z" fill="#b45309"/>
+    <rect x="60" y="90" width="40" height="110" rx="6" fill="#78350f"/>
+    <rect x="110" y="90" width="40" height="110" rx="6" fill="#a16207"/>
+    <rect x="160" y="90" width="20" height="60" rx="6" fill="#166534"/>
+    <rect x="200" y="60" width="60" height="140" rx="8" fill="#f59e0b"/>
+    <rect x="280" y="76" width="40" height="46" rx="6" fill="#f8fafc" stroke="#334155"/>
+    <rect x="336" y="76" width="40" height="46" rx="6" fill="#f8fafc" stroke="#334155"/>
+    <rect x="280" y="140" width="96" height="52" rx="8" fill="#dc2626"/>
+    <text x="292" y="174" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">OPEN</text>
+  </g>
+  <g transform="translate(665 360)">
+    <rect x="0" y="0" width="424" height="200" rx="18" fill="#14532d"/>
+    <path d="M20 160 C90 150 110 60 190 84 C270 108 290 150 380 118" fill="none" stroke="#34d399" stroke-width="8" stroke-dasharray="18 12"/>
+    <circle cx="20" cy="160" r="14" fill="#34d399"/>
+    <circle cx="380" cy="118" r="14" fill="#fbbf24"/>
+    <circle cx="20" cy="160" r="6" fill="#0f172a"/>
+    <circle cx="380" cy="118" r="6" fill="#0f172a"/>
+    <text x="40" y="48" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Order #1042 • Out for delivery</text>
+    <text x="40" y="192" fill="#a7f3d0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Pickup: Joshi Kirana Corner → Drop: Priya (1.8 km)</text>
+  </g>
+</svg>

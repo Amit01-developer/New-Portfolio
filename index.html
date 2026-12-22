@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dusk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amit Chaurasiya — Full Stack Developer & AI Enthusiast</title>
+  <meta name="description" content="Full Stack Developer & AI Enthusiast — 9× National Hackathon Finalist, building fast, deliberate digital products.">
+  <meta name="author" content="Amit Chaurasiya">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- Fixed grid rules -->
+<div class="grid-rules" aria-hidden="true"></div>
+
+<!-- Ambient blobs -->
+<div class="ambient-bg" aria-hidden="true">
+  <span class="ambient-blob-a"></span>
+  <span class="ambient-blob-b"></span>
+  <span class="ambient-blob-c"></span>
+</div>
+
+<!-- Mobile menu overlay -->
+<div class="sm-wrap" id="sm-wrap" aria-hidden="true">
+  <div class="sm-prelayers" aria-hidden="true">
+    <div class="sm-prelayer" style="--i:0"></div>
+    <div class="sm-prelayer" style="--i:1"></div>
+  </div>
+  <aside class="sm-panel" id="sm-panel" aria-label="Site menu">
+    <nav aria-label="Mobile">
+      <ul class="sm-list" role="list">
+        <li><a class="sm-item" href="#home"    style="--i:0" data-index="01"><span>Home</span></a></li>
+        <li><a class="sm-item" href="#about"   style="--i:1" data-index="02"><span>About</span></a></li>
+        <li><a class="sm-item" href="#skills"  style="--i:2" data-index="03"><span>Skills</span></a></li>
+        <li><a class="sm-item" href="#experience" style="--i:3" data-index="04"><span>Experience</span></a></li>
+        <li><a class="sm-item" href="#projects" style="--i:4" data-index="05"><span>Projects</span></a></li>
+        <li><a class="sm-item" href="#rewards" style="--i:5" data-index="06"><span>Rewards</span></a></li>
+        <li><a class="sm-item" href="#linktree" style="--i:6" data-index="07"><span>Links</span></a></li>
+        <li><a class="sm-item" href="#contact" style="--i:7" data-index="08"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="sm-socials">
+      <h3 class="sm-socials-title">Socials</h3>
+      <ul class="sm-socials-list" role="list">
+        <li><a href="https://github.com/Amit01-developer" target="_blank" rel="noopener" class="sm-social-link" style="--i:0">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/iamitchaurasiya/" target="_blank" rel="noopener" class="sm-social-link" style="--i:1">LinkedIn</a></li>
+        <li><a href="mailto:mr.amit16chaurasiya@gmail.com" class="sm-social-link" style="--i:2">Mail</a></li>
+      </ul>
+      <a href="mailto:mr.amit16chaurasiya@gmail.com" class="sm-status" style="--i:3">
+        <span class="status-dot"></span>Available for new builds
+      </a>
+    </div>
+  </aside>
+</div>
+
+<!-- Navbar -->
+<header class="site-nav" id="site-nav">
+  <div class="wrap site-nav-inner">
+    <a class="brand" href="#home" aria-label="Amit Chaurasiya"><span>Amit Chaurasiya</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#rewards">Rewards</a>
+      <a href="#linktree">Links</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Switch theme">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="Resume.pdf" target="_blank" class="status-pill">
+        <span class="status-dot"></span>Available for new builds
+      </a>
+      <button class="sm-toggle" id="sm-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sm-panel">
+        <span class="sm-toggle-text" aria-hidden="true">
+          <span class="sm-t-line">Menu</span>
+          <span class="sm-t-line">Close</span>
+        </span>
+        <span class="sm-icon" aria-hidden="true">
+          <span class="sm-icon-h"></span>
+          <span class="sm-icon-v"></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section class="hero" id="home">
+
+  <span class="prlx-chip" data-prlx="0.22" style="top:18%;right:38%">26.4499° N, 80.3319° E</span>
+  <span class="prlx-chip" data-prlx="0.14" style="top:12%;right:12%">EST. 2024 · KANPUR</span>
+  <span class="prlx-chip" data-prlx="0.28" style="bottom:20%;right:36%">9× HACKATHON FINALIST</span>
+  <span class="prlx-chip" data-prlx="0.18" style="bottom:12%;right:8%">DESIGN × CODE</span>
+
+  <div class="wrap hero-two-col">
+
+    <!-- LEFT: text -->
+    <div class="hero-inner">
+      <p class="hero-kicker kicker" data-reveal="true">Full-stack developer · AI Enthusiast · Hackathon Builder</p>
+
+      <h1 class="hero-title" data-reveal="true" style="--rd:0.06s">
+        Building with
+        <em>purpose.</em>
+      </h1>
+
+      <p class="hero-copy" data-reveal="true" style="--rd:0.12s">
+        I'm Amit Chaurasiya — a Full Stack Developer. I build fast, deliberate digital products end-to-end: strategy, design, engineering. 9× National Hackathon Finalist, E-Summit'26 IIT Roorkee Finalist, and 4× IIT Kanpur Delegate.
+      </p>
+
+      <div class="hero-actions" data-reveal="true" style="--rd:0.18s">
+        <a class="btn-splat" href="#projects"><span>View projects</span></a>
+        <a class="btn-ghost" href="#contact">Contact me</a>
+      </div>
+
+      <div class="hero-socials" data-reveal="true" style="--rd:0.22s">
+        <a href="https://github.com/Amit01-developer" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/iamitchaurasiya/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://x.com/MrChaurasiya12" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="mailto:mr.amit16chaurasiya@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+
+      <div class="hero-meta" data-reveal="true" style="--rd:0.28s">
+        <div><span class="label">Name</span><span class="value">Amit Chaurasiya</span></div>
+        <div><span class="label">Focus</span><span class="value">Full-stack · Web &amp; AI</span></div>
+        <div><span class="label">Based</span><span class="value">Kanpur, India</span></div>
+        <div><span class="label">Status</span><span class="value">Available for new builds</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: photo -->
+    <div class="hero-photo-side" data-reveal="true" style="--rd:0.1s">
+      <div class="hero-photo-frame">
+        <img src="MY PIC.jpg" alt="Amit Chaurasiya" class="hero-photo-img">
+        <div class="hero-photo-glow"></div>
+      </div>
+      <div class="hero-photo-deco deco-a"></div>
+      <div class="hero-photo-deco deco-b"></div>
+    </div>
+
+  </div>
+
+  <!-- bottom scroll bar -->
+  <div class="wrap hero-scroll-wrap">
+    <span class="hero-scroll-label">Scroll to explore</span>
+    <span class="hero-scroll-hint">↓</span>
+  </div>
+
+</section>
+
+<!-- ═══════════════════════ STATEMENT ═══════════════════════ -->
+<section class="section-tight statement" id="about">
+  <div class="wrap" data-reveal="true">
+    <p>I build products that feel <em>fast</em>, look intentional, and solve problems that matter.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+<section class="section about-sec">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-left" data-reveal="left">
+        <span class="kicker">About me</span>
+        <h2>Passionate <em>Developer</em></h2>
+        <p>I'm a passionate Full Stack Developer with expertise in building modern web applications and AI-powered solutions. With a strong foundation in both frontend and backend technologies, I enjoy creating seamless user experiences and robust server-side architectures.</p>
+        <p>As a 9× National Hackathon Finalist, E-Summit'26 IIT Roorkee Finalist, Hackathon Organizer, and 4× IIT Kanpur Delegate, I enjoy turning ambitious ideas into impactful products. My internship experience includes AICTE, CBSOIT, Infosys InStep, and Vaishnav Technologies.</p>
+      </div>
+      <div class="about-right" data-reveal="true">
+        <div class="stat-card"><div class="stat-num">8+</div><div class="stat-lbl">Projects Completed</div></div>
+        <div class="stat-card"><div class="stat-num">2+</div><div class="stat-lbl">Years Experience</div></div>
+        <div class="stat-card"><div class="stat-num">9×</div><div class="stat-lbl">Hackathon Finalist</div></div>
+        <div class="stat-card"><div class="stat-num">20+</div><div class="stat-lbl">Technologies</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ SKILLS / TOOLBOX ═══════════════════════ -->
+<section class="section worked" id="skills">
+  <div class="wrap">
+    <div class="worked-head" data-reveal="true">
+      <span class="kicker">Toolbox</span>
+      <h2>Worked with the tools <em>that ship</em></h2>
+      <p>The stack behind every build — from first commit to production.</p>
+    </div>
+  </div>
+
+  <div class="logowall" aria-hidden="true">
+    <div class="logo-row">
+      <div class="logo-track">
+        <span class="logo-chip" style="--brand:#e34f26"><span class="logo-mark">H</span><span class="logo-name">HTML5</span></span>
+        <span class="logo-chip" style="--brand:#1572b6"><span class="logo-mark">C</span><span class="logo-name">CSS3</span></span>
+        <span class="logo-chip" style="--brand:#f7df1e"><span class="logo-mark">J</span><span class="logo-name">JavaScript</span></span>
+        <span class="logo-chip" style="--brand:#3178c6"><span class="logo-mark">T</span><span class="logo-name">TypeScript</span></span>
+        <span class="logo-chip" style="--brand:#61dafb"><span class="logo-mark">R</span><span class="logo-name">React</span></span>
+        <span class="logo-chip" style="--brand:#646cff"><span class="logo-mark">V</span><span class="logo-name">Vite</span></span>
+        <span class="logo-chip" style="--brand:#06b6d4"><span class="logo-mark">T</span><span class="logo-name">Tailwind CSS</span></span>
+        <span class="logo-chip" style="--brand:#3ecf8e"><span class="logo-mark">N</span><span class="logo-name">Node.js</span></span>
+        <span class="logo-chip" style="--brand:#3776ab"><span class="logo-mark">P</span><span class="logo-name">Python</span></span>
+        <span class="logo-chip" style="--brand:#009485"><span class="logo-mark">F</span><span class="logo-name">Flask</span></span>
+        <span class="logo-chip" style="--brand:#059669"><span class="logo-mark">F</span><span class="logo-name">FastAPI</span></span>
+        <span class="logo-chip" style="--brand:#ffca28"><span class="logo-mark">F</span><span class="logo-name">Firebase</span></span>
+        <span class="logo-chip" style="--brand:#4169e1"><span class="logo-mark">P</span><span class="logo-name">PostgreSQL</span></span>
+        <span class="logo-chip" style="--brand:#ff6b35"><span class="logo-mark">E</span><span class="logo-name">Express.js</span></span>
+        <span class="logo-chip" style="--brand:#2496ed"><span class="logo-mark">D</span><span class="logo-name">Docker</span></span>
+        <span class="logo-chip" style="--brand:#f05032"><span class="logo-mark">G</span><span class="logo-name">Git</span></span>
+        <span class="logo-chip" style="--brand:#ff6c37"><span class="logo-mark">P</span><span class="logo-name">Postman</span></span>
+        <span class="logo-chip" style="--brand:#000"><span class="logo-mark">V</span><span class="logo-name">Vercel</span></span>
+        <span class="logo-chip" style="--brand:#00c7b7"><span class="logo-mark">N</span><span class="logo-name">Netlify</span></span>
+        <span class="logo-chip" style="--brand:#4285f4"><span class="logo-mark">G</span><span class="logo-name">Gemini API</span></span>
+        <!-- duplicate for seamless loop -->
+        <span class="logo-chip" style="--brand:#e34f26"><span class="logo-mark">H</span><span class="logo-name">HTML5</span></span>
+        <span class="logo-chip" style="--brand:#1572b6"><span class="logo-mark">C</span><span class="logo-name">CSS3</span></span>
+        <span class="logo-chip" style="--brand:#f7df1e"><span class="logo-mark">J</span><span class="logo-name">JavaScript</span></span>
+        <span class="logo-chip" style="--brand:#3178c6"><span class="logo-mark">T</span><span class="logo-name">TypeScript</span></span>
+        <span class="logo-chip" style="--brand:#61dafb"><span class="logo-mark">R</span><span class="logo-name">React</span></span>
+        <span class="logo-chip" style="--brand:#646cff"><span class="logo-mark">V</span><span class="logo-name">Vite</span></span>
+        <span class="logo-chip" style="--brand:#06b6d4"><span class="logo-mark">T</span><span class="logo-name">Tailwind CSS</span></span>
+        <span class="logo-chip" style="--brand:#3ecf8e"><span class="logo-mark">N</span><span class="logo-name">Node.js</span></span>
+        <span class="logo-chip" style="--brand:#3776ab"><span class="logo-mark">P</span><span class="logo-name">Python</span></span>
+        <span class="logo-chip" style="--brand:#009485"><span class="logo-mark">F</span><span class="logo-name">Flask</span></span>
+        <span class="logo-chip" style="--brand:#059669"><span class="logo-mark">F</span><span class="logo-name">FastAPI</span></span>
+        <span class="logo-chip" style="--brand:#ffca28"><span class="logo-mark">F</span><span class="logo-name">Firebase</span></span>
+        <span class="logo-chip" style="--brand:#4169e1"><span class="logo-mark">P</span><span class="logo-name">PostgreSQL</span></span>
+        <span class="logo-chip" style="--brand:#ff6b35"><span class="logo-mark">E</span><span class="logo-name">Express.js</span></span>
+        <span class="logo-chip" style="--brand:#2496ed"><span class="logo-mark">D</span><span class="logo-name">Docker</span></span>
+        <span class="logo-chip" style="--brand:#f05032"><span class="logo-mark">G</span><span class="logo-name">Git</span></span>
+        <span class="logo-chip" style="--brand:#ff6c37"><span class="logo-mark">P</span><span class="logo-name">Postman</span></span>
+        <span class="logo-chip" style="--brand:#000"><span class="logo-mark">V</span><span class="logo-name">Vercel</span></span>
+        <span class="logo-chip" style="--brand:#00c7b7"><span class="logo-mark">N</span><span class="logo-name">Netlify</span></span>
+        <span class="logo-chip" style="--brand:#4285f4"><span class="logo-mark">G</span><span class="logo-name">Gemini API</span></span>
+      </div>
+    </div>
+    <div class="logo-row">
+      <div class="logo-track rev">
+        <span class="logo-chip" style="--brand:#ff4d8d"><span class="logo-mark">Y</span><span class="logo-name">YOLOv8</span></span>
+        <span class="logo-chip" style="--brand:#5c3ee8"><span class="logo-mark">O</span><span class="logo-name">OpenCV</span></span>
+        <span class="logo-chip" style="--brand:#ffb224"><span class="logo-mark">E</span><span class="logo-name">EasyOCR</span></span>
+        <span class="logo-chip" style="--brand:#3ecf8e"><span class="logo-mark">M</span><span class="logo-name">Machine Learning</span></span>
+        <span class="logo-chip" style="--brand:#4a90d9"><span class="logo-mark">C</span><span class="logo-name">Computer Vision</span></span>
+        <span class="logo-chip" style="--brand:#2ea44f"><span class="logo-mark">G</span><span class="logo-name">GitHub</span></span>
+        <span class="logo-chip" style="--brand:#007acc"><span class="logo-mark">V</span><span class="logo-name">VS Code</span></span>
+        <span class="logo-chip" style="--brand:#ff6b35"><span class="logo-mark">R</span><span class="logo-name">Render</span></span>
+        <span class="logo-chip" style="--brand:#528dd3"><span class="logo-mark">L</span><span class="logo-name">Leaflet</span></span>
+        <span class="logo-chip" style="--brand:#ef4444"><span class="logo-mark">R</span><span class="logo-name">React Router</span></span>
+        <span class="logo-chip" style="--brand:#7c3aed"><span class="logo-mark">R</span><span class="logo-name">Recharts</span></span>
+        <span class="logo-chip" style="--brand:#f97316"><span class="logo-mark">J</span><span class="logo-name">JWT</span></span>
+        <span class="logo-chip" style="--brand:#06b6d4"><span class="logo-mark">S</span><span class="logo-name">SQLite</span></span>
+        <span class="logo-chip" style="--brand:#47a248"><span class="logo-mark">M</span><span class="logo-name">MongoDB</span></span>
+        <span class="logo-chip" style="--brand:#ff4d8d"><span class="logo-mark">Y</span><span class="logo-name">YOLOv8</span></span>
+        <span class="logo-chip" style="--brand:#5c3ee8"><span class="logo-mark">O</span><span class="logo-name">OpenCV</span></span>
+        <span class="logo-chip" style="--brand:#ffb224"><span class="logo-mark">E</span><span class="logo-name">EasyOCR</span></span>
+        <span class="logo-chip" style="--brand:#3ecf8e"><span class="logo-mark">M</span><span class="logo-name">Machine Learning</span></span>
+        <span class="logo-chip" style="--brand:#4a90d9"><span class="logo-mark">C</span><span class="logo-name">Computer Vision</span></span>
+        <span class="logo-chip" style="--brand:#2ea44f"><span class="logo-mark">G</span><span class="logo-name">GitHub</span></span>
+        <span class="logo-chip" style="--brand:#007acc"><span class="logo-mark">V</span><span class="logo-name">VS Code</span></span>
+        <span class="logo-chip" style="--brand:#ff6b35"><span class="logo-mark">R</span><span class="logo-name">Render</span></span>
+        <span class="logo-chip" style="--brand:#528dd3"><span class="logo-mark">L</span><span class="logo-name">Leaflet</span></span>
+        <span class="logo-chip" style="--brand:#ef4444"><span class="logo-mark">R</span><span class="logo-name">React Router</span></span>
+        <span class="logo-chip" style="--brand:#7c3aed"><span class="logo-mark">R</span><span class="logo-name">Recharts</span></span>
+        <span class="logo-chip" style="--brand:#f97316"><span class="logo-mark">J</span><span class="logo-name">JWT</span></span>
+        <span class="logo-chip" style="--brand:#06b6d4"><span class="logo-mark">S</span><span class="logo-name">SQLite</span></span>
+        <span class="logo-chip" style="--brand:#47a248"><span class="logo-mark">M</span><span class="logo-name">MongoDB</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skill categories -->
+  <div class="wrap skill-cats">
+    <div class="skill-cat" data-reveal="true" style="--rd:0.0s">
+      <div class="skill-cat-head"><i class="fas fa-palette"></i><h3>Frontend</h3></div>
+      <div class="skill-pills">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+        <span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>React Router</span>
+      </div>
+    </div>
+    <div class="skill-cat" data-reveal="true" style="--rd:0.1s">
+      <div class="skill-cat-head"><i class="fas fa-server"></i><h3>Backend</h3></div>
+      <div class="skill-pills">
+        <span>Python</span><span>Flask</span><span>FastAPI</span><span>Node.js</span>
+        <span>Express.js</span><span>PostgreSQL</span><span>Firebase</span>
+      </div>
+    </div>
+    <div class="skill-cat" data-reveal="true" style="--rd:0.2s">
+      <div class="skill-cat-head"><i class="fas fa-brain"></i><h3>AI &amp; ML</h3></div>
+      <div class="skill-pills">
+        <span>Machine Learning</span><span>Computer Vision</span><span>YOLOv8</span>
+        <span>OpenCV</span><span>EasyOCR</span><span>Gemini API</span>
+      </div>
+    </div>
+    <div class="skill-cat" data-reveal="true" style="--rd:0.3s">
+      <div class="skill-cat-head"><i class="fas fa-tools"></i><h3>Tools &amp; Others</h3></div>
+      <div class="skill-pills">
+        <span>Git</span><span>VS Code</span><span>Docker</span><span>Postman</span>
+        <span>Render</span><span>Vercel</span><span>Netlify</span><span>Leaflet</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="true">
+      <span class="kicker">Experience</span>
+      <h2>Experience &amp; <em>Education</em></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.0s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2026</span>
+          <h3>Organizer</h3>
+          <h4>GDG on Campus, Kanpur Institute of Technology</h4>
+          <p>Organizing Google Developer Group (GDG) on Campus events at KIT, including tech sessions, hands-on workshops, and community-building activities that help students learn Google technologies and grow their developer skills.</p>
+          <div class="tl-tags"><span>Event Management</span><span>Community Building</span><span>Team Collaboration</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.05s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2025</span>
+          <h3>Campus Ambassador</h3>
+          <h4>Unstop</h4>
+          <p>Campus Ambassador at Unstop, promoting student engagement, organizing outreach activities, and driving platform awareness.</p>
+          <div class="tl-tags"><span>Leadership</span><span>Time Management</span><span>Team Collaboration</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.1s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2025</span>
+          <h3>Founder &amp; Organizer</h3>
+          <h4>HACKtoLEARN</h4>
+          <p>HACKtoLEARN is a 24-hour online hackathon designed to boost creativity, problem-solving, and tech skills.</p>
+          <div class="tl-tags"><span>Leadership</span><span>Time Management</span><span>Rapid Prototyping</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.15s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2025</span>
+          <h3>Web Development Intern</h3>
+          <h4>Vaishnav Technologies</h4>
+          <p>Assisted in creating fully responsive and user-friendly web interfaces by utilizing HTML, CSS, and JavaScript, ensuring smooth performance and an engaging user experience.</p>
+          <div class="tl-tags"><span>Web Development</span><span>CSS Framework</span><span>Responsive Design</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.2s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2024–2028</span>
+          <h3>B.Tech — Information Technology</h3>
+          <h4>Kanpur Institute of Technology</h4>
+          <p>Currently pursuing Bachelor of Technology with focus on full-stack development, data structures, algorithms, and modern web technologies. Actively participating in hackathons and coding competitions.</p>
+          <div class="tl-tags"><span>2× Batch Topper</span><span>Problem Solving</span><span>Team Collaboration</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.25s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2023</span>
+          <h3>Volunteer</h3>
+          <h4>National Council for Science &amp; Technology Communication</h4>
+          <p>State-level competition focused on the exhibition and demonstration of innovative projects, organized under NCSTC.</p>
+          <div class="tl-tags"><span>State-level Competition</span><span>Problem Solving</span><span>Team Collaboration</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal="true" style="--rd:0.3s">
+        <div class="tl-line"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">2024</span>
+          <h3>Open Source Contributor</h3>
+          <h4>GitHub Projects</h4>
+          <p>Contributing to open source projects and maintaining personal repositories. Sharing knowledge through code and collaborating with the developer community.</p>
+          <div class="tl-tags"><span>Version Control</span><span>Code Review</span><span>Community Building</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="true">
+      <span class="kicker">Portfolio</span>
+      <h2>Recent <em>Projects</em></h2>
+      <p>Full-stack platforms, AI tools, and production-grade builds.</p>
+    </div>
+    <div class="proj-grid">
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.0s">
+        <div class="proj-img-wrap">
+          <img src="certichain-preview.svg" alt="CertiChain" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/CertiChain.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://certi-chain-1.vercel.app/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>CertiChain</h3>
+          <p>A secure digital certificate management platform for issuing, managing, and verifying credentials, with QR-based public verification, audit logs, role-based access, and blockchain-anchored hashes for tamper-proof validation.</p>
+          <div class="proj-tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>Blockchain</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.05s">
+        <div class="proj-img-wrap">
+          <img src="mohalla-preview.svg" alt="Mohalla Express" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/MOHALLA-EXPRESS.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://mohalla-express-one.vercel.app/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>Mohalla Express</h3>
+          <p>A hyperlocal grocery delivery platform that digitizes neighbourhood kirana stores, connecting customers, shopkeepers, and delivery partners through role-based dashboards with cart, checkout, and live order tracking.</p>
+          <div class="proj-tags"><span>React 19</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span><span>Recharts</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.1s">
+        <div class="proj-img-wrap">
+          <img src="campusmitraa-preview.png" alt="CampusMitraa" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/CampusMitraa.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://campus-mitraa.vercel.app/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>CampusMitraa</h3>
+          <p>A platform for college students to rent, borrow, and share campus essentials, reducing expenses, minimizing waste, and building a trusted campus community.</p>
+          <div class="proj-tags"><span>React</span><span>Vite</span><span>Flask</span><span>Firebase</span><span>JWT</span><span>Gemini</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.15s">
+        <div class="proj-img-wrap">
+          <img src="grid-lock-preview.svg" alt="TraffiSense AI" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/Grid-Lock-Round-2.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://grid-lock-round-2.vercel.app/dashboard" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>TraffiSense AI</h3>
+          <p>An AI-assisted traffic enforcement dashboard for detecting and reviewing high-risk road violations from camera evidence.</p>
+          <div class="proj-tags"><span>React</span><span>FastAPI</span><span>YOLOv8</span><span>OpenCV</span><span>EasyOCR</span><span>Docker</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.2s">
+        <div class="proj-img-wrap">
+          <img src="silrahi-preview.svg" alt="SilRahi" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/SilRahi.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://sil-rahi.vercel.app/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>SilRahi</h3>
+          <p>A production-ready women-support platform for tailoring and sewing work, connecting customers with verified women tailors.</p>
+          <div class="proj-tags"><span>React</span><span>Node.js</span><span>Express</span><span>Firestore</span><span>Firebase Storage</span><span>Leaflet</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.25s">
+        <div class="proj-img-wrap">
+          <img src="uno-preview.png" alt="UNO Online" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/UNO.git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://uno-ashen.vercel.app/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>UNO Online</h3>
+          <p>A real-time multiplayer UNO card game built with React, TypeScript, Firebase, and Tailwind CSS.</p>
+          <div class="proj-tags"><span>React 19</span><span>TypeScript</span><span>Tailwind CSS</span><span>Firebase</span><span>Vite</span><span>Vercel</span></div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal="true" style="--rd:0.3s">
+        <div class="proj-img-wrap">
+          <img src="Screenshot 2026-02-02 114253.png" alt="Rural Guidance Chatbot" class="proj-img" loading="lazy">
+          <div class="proj-overlay">
+            <a href="https://github.com/Amit01-developer/Rural-Guidance-Chatbot" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://amit01-developer.github.io/Rural-Guidance-Chatbot-/" target="_blank" rel="noopener" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3>Rural Guidance Chatbot</h3>
+          <p>An AI-powered chatbot designed to assist rural communities with information and support.</p>
+          <div class="proj-tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>MongoDB</span><span>APIs</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ REWARDS ═══════════════════════ -->
+<section class="section" id="rewards">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="true">
+      <span class="kicker">Achievements</span>
+      <h2>Rewards &amp; <em>Recognition</em></h2>
+    </div>
+    <div class="rewards-grid">
+
+      <div class="reward-card" data-reveal="true" style="--rd:0.0s">
+        <div class="reward-icon"><i class="fas fa-trophy"></i></div>
+        <div class="reward-body">
+          <h3>Hackathon Winner</h3>
+          <span class="reward-date">2024</span>
+          <p>Won fourth place in college-level hackathon for developing an innovative AI-powered solution.</p>
+          <span class="reward-badge">🏆 4th Place</span>
+        </div>
+      </div>
+
+      <div class="reward-card" data-reveal="true" style="--rd:0.07s">
+        <div class="reward-icon"><i class="fas fa-trophy"></i></div>
+        <div class="reward-body">
+          <h3>9× National Hackathon Finalist</h3>
+          <span class="reward-date">2024–26</span>
+          <p>National-level Hackathon for developing innovative ideas.</p>
+          <span class="reward-badge">🏅 National Finalist</span>
+        </div>
+      </div>
+
+      <div class="reward-card" data-reveal="true" style="--rd:0.14s">
+        <div class="reward-icon"><i class="fas fa-medal"></i></div>
+        <div class="reward-body">
+          <h3>Coding Competition HackerRank</h3>
+          <span class="reward-date">2024</span>
+          <p>Secured Runner-Up position in inter-college programming contest, demonstrating strong problem-solving skills.</p>
+          <span class="reward-badge">🏆 1st Runner-Up</span>
+        </div>
+      </div>
+
+      <div class="reward-card" data-reveal="true" style="--rd:0.21s">
+        <div class="reward-icon"><i class="fas fa-star"></i></div>
+        <div class="reward-body">
+          <h3>Batch Topper — 2 Consecutive Years</h3>
+          <span class="reward-date">2024–2026</span>
+          <p>Topped my batch for two consecutive years with consistent academic performance across computer science subjects and practical implementations.</p>
+          <span class="reward-badge">🥇 1st Rank</span>
+        </div>
+      </div>
+
+      <div class="reward-card" data-reveal="true" style="--rd:0.28s">
+        <div class="reward-icon"><i class="fas fa-lightbulb"></i></div>
+        <div class="reward-body">
+          <h3>4× IIT Kanpur Delegate &amp; IIT Roorkee Finalist</h3>
+          <span class="reward-date">2024–26</span>
+          <p>Recognized for innovative approach in developing AI-powered solutions.</p>
+          <span class="reward-badge">💡 Innovation</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CONNECT / LINKTREE ═══════════════════════ -->
+<section class="section" id="linktree">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="true">
+      <span class="kicker">Socials</span>
+      <h2>Connect <em>With Me</em></h2>
+    </div>
+    <div class="linktree-grid">
+      <div class="linktree-profile" data-reveal="left">
+        <img src="MY PIC.jpg" alt="Amit Chaurasiya" class="lt-avatar">
+        <h3>@AmitChaurasiya</h3>
+        <p>BTech Student &amp; Developer</p>
+        <a href="mailto:mr.amit16chaurasiya@gmail.com" class="status-pill" style="margin-top:1.2rem">
+          <span class="status-dot"></span>Available for new builds
+        </a>
+      </div>
+      <div class="linktree-links" data-reveal="true">
+        <a href="https://github.com/Amit01-developer" target="_blank" rel="noopener" class="lt-link"><i class="fab fa-github"></i><span>GitHub Profile</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://www.linkedin.com/in/iamitchaurasiya/" target="_blank" rel="noopener" class="lt-link"><i class="fab fa-linkedin"></i><span>LinkedIn Profile</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://x.com/MrChaurasiya12" target="_blank" rel="noopener" class="lt-link"><i class="fab fa-twitter"></i><span>Twitter Profile</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://devfolio.co/@DeveloperAmit" target="_blank" rel="noopener" class="lt-link"><i class="fas fa-user-circle"></i><span>Devfolio</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://learn.microsoft.com/en-in/users/amitchaurasiya-2798/" target="_blank" rel="noopener" class="lt-link"><i class="fab fa-microsoft"></i><span>Microsoft Learn</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://leetcode.com/u/LT2AOuLbhH/" target="_blank" rel="noopener" class="lt-link"><i class="fas fa-code"></i><span>LeetCode Profile</span><i class="fas fa-arrow-right"></i></a>
+        <a href="https://www.instagram.com/the_amit_116/" target="_blank" rel="noopener" class="lt-link"><i class="fab fa-instagram"></i><span>Instagram</span><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+<section class="section contact-sec" id="contact">
+  <div class="wrap">
+    <div class="contact-inner" data-reveal="true">
+      <span class="kicker">Contact</span>
+      <h2>Let's work <em>together.</em></h2>
+      <p>Open to new opportunities, interesting projects, or just a chat about technology.</p>
+      <div class="contact-links">
+        <a href="mailto:mr.amit16chaurasiya@gmail.com" class="contact-link"><i class="fas fa-envelope"></i><span>mr.amit16chaurasiya@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/iamitchaurasiya/" target="_blank" rel="noopener" class="contact-link"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+        <a href="https://github.com/Amit01-developer" target="_blank" rel="noopener" class="contact-link"><i class="fab fa-github"></i><span>GitHub</span></a>
+        <a href="tel:+918052053578" class="contact-link"><i class="fas fa-phone"></i><span>+91 8052053578</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer-inner">
+    <span>© 2026 Amit Chaurasiya — All rights reserved.</span>
+    <span>Made with ❤️ in Kanpur</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
